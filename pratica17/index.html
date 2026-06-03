@@ -1,0 +1,128 @@
+<!-- Aluno: Aquiles Miquéias Freitas Teixeira -->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados:</title>
+   <style>
+    *{
+        border: 0px;
+        padding: 0px;
+    }
+    html{
+        font-size: 62.5;
+    }
+    #resultado{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1rem;
+        background-color: #d3d3d3;
+    }
+    #acimaMedia{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1rem;
+        background-color: burlywood;
+    }
+    #abaixoMedia{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1rem;
+        background-color: orange;
+    }
+   
+    .resultado{
+        background-color: #d3d3d3;
+    }
+    .acima{
+        background-color: burlywood;
+    }
+    .abaixo{
+        background-color: orange;
+    }
+    body{
+        background-color: #d3d3d3;
+    }
+   
+   </style>
+</head>
+
+<body>
+    <header>
+        <section class="resultado">
+            <H3>RESULTADOS</H3>
+        </section>
+       
+        
+        <div id="resultado"></div>
+        
+    </header>
+    <section class="acima">
+        <h3>NOTAS ACIMA DA MÉDIA:</h3>
+        <div id="acimaMedia"></div>
+    </section>
+    <section class="abaixo">
+        <h3>NOTAS ABAIXO DA MÉDIA:</h3>
+    <div id="abaixoMedia"></div>
+
+    </section>
+   
+
+    <script>
+        let notas = [];
+        let = soma = 0;
+        let media = 0.0;
+        for (let i = 0; i < 5; i++) {
+            notas[i] = parseInt(prompt("Informe a nota [" + (i + 1) + "]:"));
+            if (notaInvalida(notas[i])) {
+                alert("Nota inválida!");
+                window.close();
+            }
+            soma = soma + notas[i];
+        }
+        media = soma / 5;
+        let = resultadoDiv = document.getElementById("resultado");
+        resultadoDiv.innerHTML =
+            `<p>
+            <b>Soma das notas: </b>${soma}<br>
+            <b>Média das notas: </b>${media}<br>
+            </p>`
+
+            let acimaMediaDiv = document.getElementById("acimaMedia");
+            for(let i = 0; i < 5; i++){
+                if (notas[i] > media) {
+                    acimaMediaDiv.innerHTML = acimaMediaDiv.innerHTML + 
+                    `
+                    <p>${notas[i]}<p>
+                        ` 
+                }
+            }
+
+        let abaixoMediaDiv = document.getElementById("abaixoMedia");
+        for(let i = 0; i < 5; i++){
+                if (notas[i] < media) {
+                    abaixoMediaDiv.innerHTML = abaixoMediaDiv.innerHTML +
+                    `
+                    <p>${notas[i]}<p>
+                        ` 
+                }
+            }
+
+
+            function notaInvalida(nota) {
+                return isNaN(nota) || nota < 1 || nota > 10;
+            }
+            function fechar(){
+                alert("O formulário será fechado...");
+                window.close();
+            }
+
+           
+          
+    </script>
+     <button class="botoes" title="Mostrar imagens da página"
+     name="btnMsg" value="OK" type="button"
+     onclick="fechar()">Fechar </button>
+
+</body>
+
+</html>

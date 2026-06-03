@@ -1,0 +1,129 @@
+<!-- Aluno: 
+Aquiles Miquéias Freitas Teixeira -->
+<!DOCTYPE html>
+<html lang="en">
+
+</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    
+        
+
+
+<style>
+    h1, h2{
+        color: #fff
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background-color: #4169e1;
+        
+    }
+    .rodape{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            background-color: #808080;
+            color: #fff;
+
+    }
+    .topo{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background-color: #808080;
+        color: #fff;
+    }
+    * {
+        margin: 0px;
+        border: 0px;
+        padding: 10px;
+    }
+
+    
+
+</style>
+<script>
+    var matricula = prompt("Informe a matrícula: ");
+    var nome = prompt("Informe o nome: ");
+    var sobreNome = prompt("Imforme o sobrenome: ");
+</script>
+
+</head>
+
+<body>
+    
+    <header class="topo">
+    <p>
+        <script>
+          document.write("Matrícula: " + matricula + " / " + "Usuario: " + nome + " " + sobreNome);
+        </script>
+        </p>
+        
+</header>
+        
+        
+    <h1>JAVA SCRIPT</h1>
+
+    <P>JavaScript é uma linguagem de programação de alto nível, criada em 1995 por Brendan Eich, um funcionário da
+        Netscape, empresa que criou um dos primeiros navegadores da web. É uma linguagem interpretada e baseada em eventos,
+        amplamente usada para desenvolvimento web. Inicialmente criada para tornar páginas da web interativas e para fazer
+        validações no lado cliente (front-end). Atualmente é usada em diversas áreas, incluindo servidores, aplicativos
+        móveis, jogos e até inteligência artificial.</P>
+
+    <h2>CARACTERÍSTICAS</h2>
+
+    <P>São caracaterística dessa linguagem: multiparadigma, pois suporta programação funcional, orientada a objetos e
+        baseada em eventos; interpretada, o código JavaScript é executado diretamente pelo navegador (o runtime), ou por um
+        ambiente como o Node.js, sem necessidade de compilação. dinamicamente tipada, as variáveis podem armazenar
+        diferentes tipos de dados sem necessidade de declaração explícita e juntamente com HTML e CSS, é uma das principais
+        tecnologias da web.</P>
+
+    <h2>VERSÕES</h2>
+
+   <P> O JavaScript está em evolução, sua última versão é o ECMAScript 13 (ES13) de 2022, nessa versão aconteceram
+    melhorias no acesso a índices de arrays e alterações relaionadas ao Node.js. A versão ECMAScript 3 de 1999, trouxe
+    suporte a tratamento de erros (try/catch) e manipulação de strings, a versão de ECMAScript 5 (ES5) de 2009
+    deu suporte para JSON nativo, introdução dos métodos como forEach(), map(), filter(), reduce() e melhorias de
+    segurança e desempenho. Houve uma grande atualização em 2015, o ECMAScript 6, nessa versão foram introduzidos o
+    comando let e const para declarar variáveis, classes e módulos (import/export) para organização do código, entre
+    outras. Muitas versões vieram depois, como:ECMAScript 7 em 2016, ECMAScript 8 em 2017, ECMAScript 9 em 2018,
+    ECMAScript 10 em 2019, ECMAScript 11 em 2020 e ECMAScript 12 em 2021.</P>
+       
+    <p>
+        <button title="mensagem" name="btn_close" value="ok"
+        type="button" onclick="mensagem()"> Sobre a página</button>
+        <script>
+            function mensagem() {
+                const tempo = new Date();
+                var tracejado = "----------------------------------------------------------------";
+                var dados =
+                "MENSAGEM DO SITE: \n" +
+                 tracejado + "\n" +
+                "Nome da Página..: index.html\n" +
+                "Programador: Fulano Silva\n" +
+                "Designer: Sicrano Alves\n" +
+                "Copywriter: Beltrano Zanabio\n" +
+                "Data Atual....: "  + tempo.toLocaleDateString('pt-br') + "\n" +
+                "Versão..: 1.0\n"  +
+                tracejado + "\n" +
+                "Dados do Usuário:\n" +
+                "Matricula: (" + matricula + "). Nome completp " + nome + " " + sobreNome + "\n" +
+                tracejado + "\n";
+                alert(dados);
+                console.log(dados);
+            }
+        </script>
+        </p>
+    <footer class="rodape">
+         
+         
+           
+        Para mais informações acesse:
+        <a href="https://www.w3schools.com/js/">Sobre o JavaScript</a>
+
+    </footer>
+    </body>
+</html>
+

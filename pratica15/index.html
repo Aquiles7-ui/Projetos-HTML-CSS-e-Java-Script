@@ -1,0 +1,109 @@
+<!-- Aluno: Aquiles Miquéias Freitas Teixeira -->
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0">
+    <title>Salario Liquido e Classificação de Cartao</title>
+    <style>
+
+        
+        h2 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: #463e3e;
+        }
+
+        h3 {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #463e3e;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: #b3b3b3;
+        }
+
+        /* #salarioLiquido {
+            color: #9c3912;
+        }
+
+        #classificacaoCartao {
+            color: #9c3912;
+        } */
+
+
+    </style>
+</head>
+<body>
+    <h2>Salario Liquido e Classificacao de Cartao</h2>
+    <label for="salarioBruto">Salario Bruto:</label>
+    <input type="number" id="salarioBruto" step="100" placeholder="salario Bruto" 
+    title="Informe um valor inteiro positivo"><br><br>
+
+    <label for="Descontos">Descontos:</label>
+    <input type="number" id="descontos" step="100" placeholder="descontos" 
+    title="Informe um valor inteiro positivo"><br><br>
+    
+    <label for="Comissao">Comissao:</label>
+    <input type="number" id="comissao" step="100" placeholder="comissao" 
+    title="Informe um valor inteiro positivo"><br><br>
+
+   <button onclick="calcularSalarioLiquido()">Calcular</button>
+
+   <h3 id="corSalario">Salario Liquido: <span id="salarioLiquido"></span></h3>
+   <h3 id="corClassificacaoCartao"> Classificacao do Cartao: <span id="classificacaoCartao"></span></h3>
+    
+   <script>
+
+    
+
+    function calcularSalarioLiquido(){
+        
+        let salarioBruto = parseFloat(document.getElementById('salarioBruto').value) || 0;
+        let descontos = parseFloat(document.getElementById('descontos').value) || 0;
+        let comissao = parseFloat(document.getElementById('comissao').value) || 0;
+
+        if(salarioBruto <0 || descontos < 0 || comissao < 0){
+        alert("Os valores para o salario liquido, \n" + "ou os descontos ou a comissao, nao podem ser negativos!");  
+        }
+
+        let salarioLiquido = salarioBruto - descontos + comissao;
+        document.getElementById('salarioLiquido').textContent = salarioLiquido.toFixed(2);
+        document.getElementById('corSalario').style.color= '#9c3912';
+
+        
+        let classificacao;
+
+        if(salarioLiquido < 5000){
+             classificacao = "cartao Bronze";
+        }else if (salarioLiquido < 8000){
+            classificacao = "cartao Prata";
+        }else {
+            classificacao = "cartao Ouro";
+        }
+        
+        document.getElementById('classificacaoCartao').textContent = classificacao;
+        document.getElementById('corClassificacaoCartao').style.color= '#9c3912';
+              
+    
+    }
+
+   </script>
+
+</body>
+
+<footer>
+
+        <button class="botao" name="btn_close" value="#" title="Fechar..."
+        onclick="fechar()" type="button">Fechar</button>
+
+        <script>
+            function fechar(){
+                alert("MENSAGEM\n" + "formulario será fechado...");
+                close();
+            }
+        </script>
+
+</footer>
+</html>
